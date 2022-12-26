@@ -4,13 +4,13 @@
 
 - AbstractSchema
 - Concrete Schemas
--- SchemaElement
+  - SchemaElement
 - Abstract SchemaReference [#6](../../issues/6) 
--- Concrete SchemaReferece
+  - Concrete SchemaReferece
 - SchemaContainer
 
 - DDHKey
--- RefKey - with version range
+  - RefKey - with version range
 
 ## Operations
 
