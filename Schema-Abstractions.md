@@ -25,4 +25,5 @@
 
 ### On Schema and Data
 
-- validate(self,data): Validate data against schema 
+- validate(self,data) \[write\]: Validate data against schema 
+- apply_restrictions(self,data,access) \[read\]: Apply privacy restrictions, such as sensitive attribute removal and anonmization
