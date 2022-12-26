@@ -5,7 +5,7 @@
 - AbstractSchema
 - Concrete Schemas
 -- SchemaElement
-- Abstract SchemaReference
+- Abstract SchemaReference [#6](../../issues/6) 
 -- Concrete SchemaReferece
 - SchemaContainer
 
