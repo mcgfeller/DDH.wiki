@@ -16,8 +16,11 @@
 
 ### On whole Schema
 
-- get_references(self): Get all references by path
-- get_qualifiers(self): Get qualifications of elements such as sensitivities
+- read(): Read with expanded references
+- put(): Put, with shadowing checks
+- extract_annotations(self): Walk Schema and put annotations into attributes
+  - references by path
+  - qualifications of elements such as sensitivities
 - expand_references: Walk through all references and expand them if they have the same format
 
 ### On Schema Elements / Paths
