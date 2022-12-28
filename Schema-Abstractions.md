@@ -17,7 +17,12 @@
 ### On whole Schema
 
 - `get()`: Read with expanded references
-- `put()`: Put, with shadowing checks
+- `put()`: Put, with checks:
+  - version check
+    - References to this schema by others: 
+      - Workflow asking upwards to update version
+    - References by this schema to other schema: Check existance
+  - shadowing check - cannot overwrite within an existing schema (where schema extends below element)
 - `extract_annotations(self)`: Walk Schema and put annotations into attributes
   - references by path
   - qualifications of elements such as sensitivities
