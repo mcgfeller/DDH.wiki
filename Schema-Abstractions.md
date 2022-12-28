@@ -7,7 +7,7 @@
 - AbstractSchemaElement
   - Concrete SchemaElement
 - Abstract SchemaReference [#6](../../issues/6) 
-  - Concrete SchemaReferece
+  - Concrete SchemaReference
 - SchemaContainer
 
 - DDHKey
