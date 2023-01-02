@@ -17,8 +17,8 @@
 
 ### On whole Schema
 
-- `get()`: Read with expanded references
-- `put()`: Put, with checks:
+- `prepare_get()`: Read preparations, returns schema with expanded references
+- `prepare_put()`: Write preparations, with checks:
   - version check
     - References to this schema by others: 
       - Workflow asking upwards to update version
