@@ -39,7 +39,7 @@
 
 ## Capabilities
 
-Schemas may have capabilities. Capabilities may be selected by OP modes. 
+Schemas may have capabilities. Capabilities may be selected from `permissions.AccessMode`. 
 
 - `validate(self,data)` \[write\]: Validate data against schema 
 - `apply_restrictions(self,data,access)` \[read\]: Apply privacy restrictions, such as sensitive attribute removal and anonymization
