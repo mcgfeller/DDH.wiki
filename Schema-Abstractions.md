@@ -17,8 +17,8 @@
 
 ### On whole Schema
 
-- `prepare_get()`: Read preparations, returns schema with expanded references
-- `prepare_put()`: Write preparations, with checks:
+- `prepare_schema_get()`: Read preparations, returns schema with expanded references
+- `prepare_schema_put()`: Write preparations, with checks:
   - version check
     - References to this schema by others: 
       - Workflow asking upwards to update version
@@ -33,6 +33,13 @@
 - add / replace an element
 
 ### On Schema and Data
+
+- `AbstractSchema.prepare_data_get(data)`: Check data and apply capabilities
+- `AbstractSchema.prepare_data_put(data)`: Validate and apply selected capabilities
+
+## Capabilities
+
+Schemas may have capabilities. Capabilities may be selected by OP modes. 
 
 - `validate(self,data)` \[write\]: Validate data against schema 
 - `apply_restrictions(self,data,access)` \[read\]: Apply privacy restrictions, such as sensitive attribute removal and anonymization
