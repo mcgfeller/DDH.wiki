@@ -17,8 +17,8 @@
 
 ### On whole Schema
 
-- `prepare_schema_get()`: Read preparations, returns schema with expanded references
-- `prepare_schema_put()`: Write preparations, with checks:
+- `after_schema_read()`: Read preparations, returns schema with expanded references
+- `before_schema_write()`: Write preparations, with checks:
   - version check
     - References to this schema by others: 
       - Workflow asking upwards to update version
@@ -34,8 +34,8 @@
 
 ### On Schema and Data
 
-- `AbstractSchema.prepare_data_get(data)`: Check data and apply capabilities
-- `AbstractSchema.prepare_data_put(data)`: Validate and apply selected capabilities
+- `AbstractSchema.after_data_read(data)`: Check data and apply capabilities
+- `AbstractSchema.before_data_write(data)`: Validate and apply selected capabilities
 
 ## Capabilities
 
