@@ -28,6 +28,8 @@
   - references by path
   - qualifications of elements such as sensitivities
 - `expand_references()`: Walk through all references and expand them if they have the same format
+- `get_item(key) -> AbstractSchemaElement`: get a single item at key
+- `set_item(key, s: AbstractSchemaElement)`: set (add or replace) a single item at key
 
 ### On Schema Elements / Paths
 - add / replace an element
