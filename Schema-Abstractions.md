@@ -43,5 +43,6 @@
 
 Schemas may have capabilities. Capabilities may be selected from `permissions.AccessMode`. 
 
-- `validate(self,data)` \[write\]: Validate data against schema 
-- `apply_restrictions(self,data,access)` \[read\]: Apply privacy restrictions, such as sensitive attribute removal and anonymization
+- `apply_capabilities(self,access, transaction,data)` \[read\]: Apply privacy restrictions, such as sensitive attribute removal and anonymization
+- `validate(self,data)` \[write\]: Validate data against schema - this is not a capability, as it is always triggered on write (not depending on mode). 
+
