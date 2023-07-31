@@ -26,7 +26,7 @@ Market is the API for the UI to select Data Apps. It presents descriptions, labe
 *   Recommended / GET query or POST query → List all Data Apps, by Recommender,  scrollable
 *   DataApp/id → all attributes
 
-  
+
 
 Engagement 
 -----------
@@ -38,4 +38,8 @@ Engagement is the API for the user (in the UI) to engage with a Data App. A user
 *   Data Apps
     *   Contract
     *   Consents
+
+[[Service DApps|Service DApps]]
+---------------
+
 
