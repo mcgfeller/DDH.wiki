@@ -1,4 +1,4 @@
-Service DApps can be selected by user
+Service DApps can be selected by user in their profile. 
 
 ## Storage Abstraction
 
