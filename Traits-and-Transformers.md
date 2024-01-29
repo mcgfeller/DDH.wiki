@@ -18,3 +18,6 @@ In DDH, traits are mainly attached to Schemas.
 
 # Transformer pipeline
 
+Transformers are applied by `Transformers.apply(ta: TransformerArgs)`. The applicable transformers are selected by  `Transformers.select_for_apply()`, then brought into a sequence by `Transformers.sorted()`. If a trait fails, the pipeline is aborted and the traits in `DefaultTraits._AbortTransformer` is called. 
+
+
