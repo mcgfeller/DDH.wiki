@@ -1,6 +1,6 @@
 Traits can be attached to any class. Transformers, capabilities, and privileges are subclasses of traits. 
 
-In DDH, traits are mainly attached to Schemas. 
+In DDH, traits are mainly attached to Schemas. This allows modular execution of code for a given schema location and is triggered by various operations. 
 
 # Class hierarchy
    
