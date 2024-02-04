@@ -1,5 +1,9 @@
 # Schema Abstractions
 
+The Schema is the main device to structure data, but also to attach attributes (meta data) and operations ([[Traits and Transformers|Traits and Transformers]]) to a schema.
+
+Schemas are always attached to a unique key. 
+
 ## Objects
 
 - AbstractSchema
