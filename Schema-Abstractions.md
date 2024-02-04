@@ -1,6 +1,6 @@
 # Schema Abstractions
 
-The Schema is the main device to structure data, but also to attach attributes (meta data) and operations ([[Traits and Transformers|Traits and Transformers]]) to a schema.
+The Schema is the main device to structure data, but also to attach attributes (meta data) and operations ([[Traits and Transformers|Traits and Transformers]]) to a schema. For example, if a schema supports anonymization (and carries the required annotations on its elements) it can be assigned the Anonymization _Capability,_ which in turn is invoked to perform the anonymization.
 
 Schemas are always attached to a unique key. 
 
