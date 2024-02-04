@@ -49,7 +49,7 @@ Operational Standards
 International Data Spaces Association
 -------------------------------------
 
-[Reference Architecture Model](http://Reference Architecture Model)
+[Reference Architecture Model](https://internationaldataspaces.org/offers/reference-architecture/)
 
 MyData
 ------
