@@ -28,8 +28,7 @@ Modes are supported by [Capabilities](Schema-Abstractions#traits-and-transformer
 
 ### Combined
 
-`combined` mode allows a DApp to bypass the restriction that only objects for which there are intersecting consents may be read in one transaction or session. If combinemode is invoked objects with no overlapping consent may be read (DDH paper 8.2.4).
-
+`combined` mode allows a DApp to bypass the restriction that only objects for which there are intersecting consents may be read in one transaction or session. If combined mode is invoked objects with no overlapping consent may be read (DDH paper 8.2.4).
 
 
 |Requested Mode|Consented Mode|Effect|
@@ -39,5 +38,5 @@ Modes are supported by [Capabilities](Schema-Abstractions#traits-and-transformer
 |-|-|object is checked for overlapping consents|
 |-|combined|object is checked for overlapping consents|
 
-
+The overlapping consents are determined as the intersection of object owners and all consentees, except for the transaction owner. This ensures that only objects that have a common access are combined. 
 
