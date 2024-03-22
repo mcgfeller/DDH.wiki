@@ -1,3 +1,8 @@
+The Digital Data Hub is experimental software that implements ideas from the paper:
+
+[M. Gfeller and T. Hardjono, _Privacy and Security Requirements for a Digital Data Hub_. TechRxiv, 10-Dec-2021](https://www.techrxiv.org/doi/full/10.36227/techrxiv.17048384.v1).
+
+See is also the [illustrated introduction](https://www.linkedin.com/feed/update/urn:li:activity:6891015464403693568).
 
 # Research
 # Design
