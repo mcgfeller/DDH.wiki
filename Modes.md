@@ -1,8 +1,10 @@
-**Modes are specified for the read and write operations, and sharing consents can be restricted and enhanced by modes.**
-
 # Modes
 
+Modes are specified for the read and write operations, and sharing consents can be restricted and enhanced by modes.
+
 ## REST operation modes
+
+
 
 ## Consent modes
 
@@ -12,16 +14,16 @@
 
 ## Specific Modes
 
-### Merge
+### Combine
 
-Merge mode allows a DApp to bypass the restriction that only objects for which there are intersecting consents may be read in one transaction or session. If merge mode is invoked objects with no overlapping consent may be read (DDH paper 8.2.4).
+`combine` mode allows a DApp to bypass the restriction that only objects for which there are intersecting consents may be read in one transaction or session. If combinemode is invoked objects with no overlapping consent may be read (DDH paper 8.2.4).
 
 |Requested Mode|Consented Mode|Effect|
 |-|-|-|
-|merge|-|error, requested mode must be consented|
-|merge|merge|object is read, but ignored for check|
+|combine|-|error, requested mode must be consented|
+|combine|combine|object is read, but ignored for check|
 |-|-|object is checked for overlapping consents|
-|-|merge|object is checked for overlapping consents|
+|-|combine|object is checked for overlapping consents|
 
 
 
