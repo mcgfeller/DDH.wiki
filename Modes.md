@@ -4,9 +4,13 @@ Modes are specified for the read and write operations, and sharing consents can 
 
 ## REST operation modes (requested modes)
 
+An object can be requested with certain modes, e.g. `read,anonymous` or `write,pseudonymous`. A get request always has implicit `read` mode, while put, post and delete requests have an implicit `write` mode.
 
+The modes of each request is logged in the `permission.Access` object. 
 
 ## Consent modes
+
+An object can be shared with consent with certain modes, e.g., `anonymous`.
 
 ## Restrictions on modes operation modes by consent modes
 
