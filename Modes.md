@@ -2,7 +2,7 @@
 
 Modes are specified for the read and write operations, and sharing consents can be restricted and enhanced by modes.
 
-## REST operation modes
+## REST operation modes (requested modes)
 
 
 
@@ -10,7 +10,13 @@ Modes are specified for the read and write operations, and sharing consents can 
 
 ## Restrictions on modes operation modes by consent modes
 
+Certain modes, such as `anonymous` must be requested if the accessing principal has been consented access with that mode. The mode must be requested explicitly, because the returned result may be different. 
+
+Modes can be requested that are not consented, as long as the schema supports the mode. If a mode is requested for an object that is not supported, an error is raised. 
+
 ## Implementation by capabilities
+
+Modes are supported by [Capabilities](Schema-Abstractions#traits-and-transformers), which are attached to Schemas. 
 
 ## Specific Modes
 
