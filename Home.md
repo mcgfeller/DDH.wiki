@@ -6,6 +6,7 @@ See is also the [illustrated introduction](https://www.linkedin.com/feed/update/
 
 # Research
 # Design
+## [[Implementation Architecture|Implementation Architecture]]
 ## [[Microservices|Microservices]]
 ## [[Schema Abstractions|Schema Abstractions]]
 ## [[Modes (request and consent)|Modes]]
