@@ -15,6 +15,6 @@ See is also the [illustrated introduction](https://www.linkedin.com/feed/update/
 
 # User Interface
 ## [[User Interface|User Interface]]
-## [[Main landing page|UI: Main landing page]]
-## [[DApp Detail Page|UI: DApp Page]]
+### [[Main landing page|UI: Main landing page]]
+### [[DApp Detail Page|UI: DApp Page]]
 
