@@ -1,2 +1,3 @@
 
-[[UI: Main landing page|UI: Main landing page]]
+- [[Main landing page|UI: Main landing page]]
+- [[DApp Page|UI: DApp Page]]
