@@ -32,4 +32,6 @@ Both anonymous and pseudonymous maps expire after a certain time, which is longe
 
 Anonymized and pseudonymized data is retrieved by normal get requests, including the mode `anonymous` or `pseudonymous`. The DDH key owner must be the anonymous owner as returned by the consents received call. 
 
-### Receiving Responses
+### Writing Responses
+
+The reason for a pseudonymized request is to follow up with a response. Data can be written normally, and all anonymized fields will be replaced by their original value.
