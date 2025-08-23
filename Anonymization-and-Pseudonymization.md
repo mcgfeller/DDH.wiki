@@ -28,8 +28,8 @@ The consentees will be able to see the anonymized keys using the consents receiv
 Both anonymous and pseudonymous maps expire after a certain time, which is longer for pseudonymous, so users have time to write back.
 
 
+### Getting anonymized data
 
+Anonymized and pseudonymized data is retrieved by normal get requests, including the mode `anonymous` or `pseudonymous`. The DDH key owner must be the anonymous owner as returned by the consents received call. 
 
-### Sharing Data
-
-### Receiving Responses[text](url)
+### Receiving Responses
