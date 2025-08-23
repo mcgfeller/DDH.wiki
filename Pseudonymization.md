@@ -9,13 +9,15 @@ The schema needs to declare it supports anonymization bz declaring the transform
                                   anonymization.DePseudonymize())
    sa = schemas.SchemaAttributes(version=self.version, transformers=caps)
 ```
-See #53 for a possible abbreviation.
+See [#53](https://github.com/mcgfeller/DDH/issues/53) for a possible abbreviation.
 
-With this, the schema confirms that all fields have been annotated with sensitivities: explicit id, quasi id, sensitive attribute (please refer to the paper for details):
+With this, the schema confirms that all fields have been annotated with sensitivities: explicit id, quasi id, sensitive attribute (please refer to the paper for details). This is an example of a field declaration:
 
 ```python
     sensitive_attribute: str = py_schema.SchemaField(sensitivity=schemas.Sensitivity.sa)
 ```
+
+Declared fields are anonymized and deanonymized in case of de-pseudonymization. 
 
 ### Granting anonymous or pseudonymous access
 
@@ -30,4 +32,4 @@ Both anonymous and pseudonymous maps expire after a certain time, which is longe
 
 ### Sharing Data
 
-### Receiving Responses
+### Receiving Responses[text](url)
