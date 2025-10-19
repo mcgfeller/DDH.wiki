@@ -8,7 +8,7 @@ The schema needs to declare it supports anonymization bz declaring the transform
    caps = trait.Transformers(anonymization.Anonymize(), anonymization.Pseudonymize())
    sa = schemas.SchemaAttributes(version=self.version, transformers=caps)
 ```
-`anonymization.Pseudonymize()` will automatically include `anonymization.AnonLookup()` and `anonymization.DePseudonymize()`; `anonymization.Anonymize()` will include`anonymization.AnonLookup()`, so these don't need to be included. 
+`anonymization.Pseudonymize()` will automatically include `anonymization.AnonLookup()` and `anonymization.DePseudonymize()`; `anonymization.Anonymize()` will include`anonymization.AnonLookup()`, so these don't need to be added explicitly. 
 
 With this, the schema confirms that all fields have been annotated with sensitivities: explicit id, quasi id, sensitive attribute (please refer to the paper for details). This is an example of a field declaration:
 
