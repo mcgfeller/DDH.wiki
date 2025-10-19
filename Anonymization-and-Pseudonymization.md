@@ -5,11 +5,10 @@ Pseudonymization is the ability to share data without revealing one's identity (
 The schema needs to declare it supports anonymization bz declaring the transformer capabilities for anonymization:
 
 ```python
-   caps = trait.Transformers(anonymization.AnonLookup(), anonymization.Anonymize(), anonymization.Pseudonymize(),
-                                  anonymization.DePseudonymize())
+   caps = trait.Transformers(anonymization.Anonymize(), anonymization.Pseudonymize())
    sa = schemas.SchemaAttributes(version=self.version, transformers=caps)
 ```
-See [#53](https://github.com/mcgfeller/DDH/issues/53) for a possible abbreviation.
+`anonymization.Pseudonymize()` will automatically include `anonymization.AnonLookup()` and `anonymization.DePseudonymize()`; `anonymization.Anonymize()` will include`anonymization.AnonLookup()`, so these don't need to be included. 
 
 With this, the schema confirms that all fields have been annotated with sensitivities: explicit id, quasi id, sensitive attribute (please refer to the paper for details). This is an example of a field declaration:
 
