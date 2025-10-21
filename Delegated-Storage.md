@@ -2,7 +2,7 @@ The Walled Garden architecture can rely on an outside storage, using some of its
 
 For example:
 - Solid Pods
-- [Meeco](https://meeco.me) [secure vault](https://www.meeco.me/vault)
+- [Meeco](https://meeco.me) [SVX vault](https://www.meeco.me/vault)
 
 Depending on the facilities offered, the following services can be delegated:
 * Node Storage
@@ -13,3 +13,8 @@ Depending on the facilities offered, the following services can be delegated:
 * User Management
 * Consent handling
 * Sharing
+
+API layer
+* Solid: [Universal API](https://docs.inrupt.com/guides/universal-api)
+* W3C 
+* Meeco: [SVX API](https://docs.meeco.me/)
