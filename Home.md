@@ -12,6 +12,7 @@ See is also the [illustrated introduction](https://www.linkedin.com/feed/update/
 ## [[Modes (request and consent)|Modes]]
 ### [[Anonymization and Pseudonymization|Anonymization-and-Pseudonymization]]
 ## [[Traits and Transformers|Traits and Transformers]]
+## [[Delegated Storage|Delegated Storage]]
 
 # User Interface
 ## [[User Interface|User Interface]]
