@@ -4,6 +4,8 @@ For example:
 - Solid Pods
 - [Meeco](https://meeco.me) [SVX vault](https://www.meeco.me/vault)
 
+## Services
+
 Depending on the facilities offered, the following services can be delegated:
 * Node Storage
 * Key Directory: Mapping DDH Keys to Nodes
@@ -14,7 +16,7 @@ Depending on the facilities offered, the following services can be delegated:
 * Consent handling
 * Sharing
 
-API layer
+## API layer
 * Solid: [Universal API](https://docs.inrupt.com/guides/universal-api)
 * W3C [Solid Protocols](https://solidproject.org/TR/)
 * Meeco: [SVX API](https://docs.meeco.me/)
