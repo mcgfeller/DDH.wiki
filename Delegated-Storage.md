@@ -6,8 +6,10 @@ For example:
 
 Depending on the facilities offered, the following services can be delegated:
 * Node Storage
-* Metadata storage
+* Key Directory: Mapping DDH Keys to Nodes
+* Metadata storage (can be part of Node Storage, or separate)
   * Schemas, Schema Attributes
   * Consent data
+* User Management
 * Consent handling
 * Sharing
