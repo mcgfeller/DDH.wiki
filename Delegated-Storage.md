@@ -16,5 +16,5 @@ Depending on the facilities offered, the following services can be delegated:
 
 API layer
 * Solid: [Universal API](https://docs.inrupt.com/guides/universal-api)
-* W3C 
+* W3C [Solid Protocols](https://solidproject.org/TR/)
 * Meeco: [SVX API](https://docs.meeco.me/)
