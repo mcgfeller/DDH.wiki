@@ -2,8 +2,6 @@
 
 The Schema is the main device to structure data, but also to attach attributes (metadata) and operations ([[Traits and Transformers|Traits and Transformers]]) to a schema. For example, suppose a schema supports anonymization (and carries the required annotations on its elements). In that case, it can be assigned the Anonymization _Capability,_ which in turn is invoked to perform the anonymization.
 
-Capabilities, and generally Traits, form a [microkernel architecture](https://www.oreilly.com/library/view/software-architecture-patterns/9781098134280/ch04.html) centered around the Schema. 
-
 Schemas are always attached to a unique key. 
 
 ## Objects
@@ -52,3 +50,4 @@ Schemas may have [[Traits and Transformers|Traits and Transformers]].  Capabilit
 - `apply_capabilities(self,access, transaction,data)` \[read\]: Apply privacy restrictions, such as sensitive attribute removal and anonymization
 - `validate(self,data)` \[write\]: Validate data against schema - this is not a capability, as it is always triggered on write (not depending on mode). 
 
+Capabilities, and generally Traits, form a [microkernel architecture](https://www.oreilly.com/library/view/software-architecture-patterns/9781098134280/ch04.html) centered around the Schema. 
