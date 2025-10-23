@@ -5,6 +5,8 @@ The Digital Data Hub is experimental software that implements ideas from the pap
 See is also the [illustrated introduction](https://www.linkedin.com/feed/update/urn:li:activity:6891015464403693568).
 
 # Research
+# Overall Design
+## [[Architecture|Architecture]]
 # Backend Design
 ## [[Implementation Architecture|Implementation Architecture]]
 ## [[Microservices|Microservices]]
