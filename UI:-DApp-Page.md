@@ -1,6 +1,6 @@
 ## Mockup
 
-<img width="1382" height="1026" alt="SelectedDapp" src="https://github.com/user-attachments/assets/2717a166-5885-48f8-ac10-881416d5bc79" />
+<img alt="SelectedDapp" src="https://github.com/user-attachments/assets/2717a166-5885-48f8-ac10-881416d5bc79" />
 
 
 Data App Detail Page:
