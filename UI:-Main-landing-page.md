@@ -1,6 +1,6 @@
 ## Mockup
 
-<img width="1382" height="1026" alt="MainPage" src="https://github.com/user-attachments/assets/e93a3a02-efa2-4400-ad7e-8962e9387970" />
+<img  alt="MainPage" src="https://github.com/user-attachments/assets/e93a3a02-efa2-4400-ad7e-8962e9387970" />
 
 
 
