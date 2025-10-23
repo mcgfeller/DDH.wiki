@@ -1,3 +1,9 @@
+## Mockup
+
+<img width="1382" height="1026" alt="MainPage" src="https://github.com/user-attachments/assets/e93a3a02-efa2-4400-ad7e-8962e9387970" />
+
+
+
 ## User Story
 
 As a user of the Digital Data Hub, I want to browse and select Data Apps from the Market, so that I can find and use applications relevant to my needs.
