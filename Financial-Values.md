@@ -1,4 +1,4 @@
-Abstract Schema: Financial Values at Rest and on the Move
+# Abstract Schema: Financial Values at Rest and on the Move
 
 These are the core financial objects - values, where they are, and how they come into existence, are exchanged, and disappear. The basic model is quite abstract: for example, a share in a safekeeping account is a Value (subclass Position) residing at an Account, with an optional intermediate parent portfolio and an ultimate parent Bank (which may be the Supplier). 
 
