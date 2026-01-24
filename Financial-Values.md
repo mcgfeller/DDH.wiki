@@ -6,5 +6,5 @@ The principal mechanism for creating or consuming value is a ValueFlow, which mo
 
 With a few objects, anything from a salaried job, a rent, a mortgage payment, a share paying dividends, or a financial or real option may be modelled. 
 
-<img width="1068" height="1031" alt="image" src="https://github.com/user-attachments/assets/fdcf2ebf-a7bc-43e4-8370-08f62057d12d" />
+<img width="1068" height="1031" alt="image" src="images/MFL_Objects_Values.drawio.png" />
 
